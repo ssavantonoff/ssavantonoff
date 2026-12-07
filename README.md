@@ -28,7 +28,7 @@
 
 **Стек:** Python, FastAPI, PostgreSQL, Next.js, Docker.
 
-### Intake AI
+### [Intake AI](https://github.com/ssavantonoff/intake-ai)
 
 Автоматизация приёма заявок сервисного центра с использованием
 локальной языковой модели.
