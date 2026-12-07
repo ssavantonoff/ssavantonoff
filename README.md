@@ -43,6 +43,7 @@
 - Хакатон «Лидеры цифровой трансформации — 2026».
 - Капитан команды.
 - Подписанная Android-сборка.
+- [Скачать APK](https://github.com/ssavantonoff/finny/releases/tag/v1.0.0)
 
 **Стек:** Dart, Flutter, SQLite, Riverpod.
 
