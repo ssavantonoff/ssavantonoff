@@ -1,16 +1,70 @@
-## Hi there 👋
 
-<!--
-**ssavantonoff/ssavantonoff** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Савелий Антонов
 
-Here are some ideas to get you started:
+**Python / Backend Developer in training**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Студент по специальности «Информационные системы и программирование».
+Занимаюсь созданием программных продуктов, проектированием функциональности,
+тестированием и автоматизацией бизнес-процессов.
+
+Дважды участвовал в хакатонах в качестве капитана команды CodexTeam.
+
+## Навыки
+
+- **Базовые знания:** Python, HTML, CSS, Git, Linux.
+- **Проектный опыт:** FastAPI, Django, SQL, SQLite, PostgreSQL, REST API.
+- **Дополнительно:** интеграция ИИ, функциональное тестирование,
+  проектирование приложений и организация командной разработки.
+
+## Основные проекты
+
+### [FSP Platform](https://github.com/ssavantonoff/fsp-platform)
+
+Платформа для подбора IT-специалистов на основе их квалификации.
+
+- Хакатон «Лидеры цифровой трансформации — 2026».
+- Капитан команды из двух человек.
+- Рабочий MVP, развёрнутый на VPS.
+
+**Стек:** Python, FastAPI, PostgreSQL, Next.js, Docker.
+
+### Intake AI
+
+Автоматизация приёма заявок сервисного центра с использованием
+локальной языковой модели.
+
+**Стек:** Python, FastAPI, SQLite, SQLAlchemy, Ollama.
+
+### [Finny](https://github.com/ssavantonoff/finny)
+
+Образовательное Android-приложение для обучения детей
+финансовой грамотности через игровые механики.
+
+- Хакатон «Лидеры цифровой трансформации — 2026».
+- Капитан команды.
+- Подписанная Android-сборка.
+
+**Стек:** Dart, Flutter, SQLite, Riverpod.
+
+### Code Empire
+
+Браузерный экономический симулятор развития IT-бизнеса
+от фрилансера до международной корпорации.
+
+**Стек:** JavaScript, Phaser, Vite.
+
+## Образование и сертификаты
+
+- ГБПОУ «Наро-Фоминский техникум» — 2028.
+- Информационные системы и программирование.
+- [Поколение Python — Stepik / BEEGEEK](https://stepik.org/cert/3304598) — 100%, с отличием.
+- Два сертификата участника хакатона «Лидеры цифровой трансформации».
+
+## Контакты
+
+Открыт к предложениям о стажировке и работе в IT.
+
+- [Telegram](https://t.me/svelxex)
+- [Email](mailto:ssavantonoff@gmail.com)
+
+
