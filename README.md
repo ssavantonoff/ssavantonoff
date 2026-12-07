@@ -46,7 +46,7 @@
 
 **Стек:** Dart, Flutter, SQLite, Riverpod.
 
-### Code Empire
+### [Code Empire](https://github.com/ssavantonoff/-code-empire)
 
 Браузерный экономический симулятор развития IT-бизнеса
 от фрилансера до международной корпорации.
